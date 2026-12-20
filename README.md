@@ -277,4 +277,4 @@ git branch -M main
 git remote add origin https://github.com/<you>/library-management-system.git
 git push -u origin main
 ```
-Make the repository **public**, then open the PR as your assignment requires (for example from a `feature/library-system` branch).
+Make the repository **public**, then open the PR (for example from a `feature/library-system` branch).
